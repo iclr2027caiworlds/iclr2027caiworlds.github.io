@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>ICLR 2027 Workshop - Coding Agents for Interactive Worlds</title>
+  <meta content="ICLR 2027 Workshop on Coding Agents for Interactive Worlds: learning through code across virtual and physical environments." name="description">
+  <meta content="coding agents, executable world models, program synthesis, reinforcement learning, foundation models, embodied AI, ICLR 2027 workshop" name="keywords">
+
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml">
+
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,700,700i|Raleway:300,400,500,700,800" rel="stylesheet">
+
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+  <link href="assets/css/style.css" rel="stylesheet">
+
+  <style>
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      font-family: Arial, sans-serif;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      margin: 20px 0;
+    }
+    .schedule-table th,
+    .schedule-table td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #ccc;
+      text-align: left;
+    }
+    .schedule-table th {
+      background-color: #f7f7f7;
+      font-weight: bold;
+    }
+    .schedule-table tbody tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+    .schedule-table tbody tr:hover {
+      background-color: #f1f1f1;
+    }
+    .schedule-table td.time, .schedule-table th:first-child { white-space: nowrap; }
+    .schedule-table tr.break-row td { background-color: #fff3cd80 !important; }
+    .schedule-table tr.poster-row td { background-color: #d1ecf180 !important; }
+    @media (max-width: 768px) {
+      .schedule-table th,
+      .schedule-table td {
+        padding: 10px;
+      }
+    }
+
+    /* Unified portrait styles */
+    #organizers .speaker img,
+    #speakers .speaker img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 50%;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 15px;
+    }
+
+    #cfp h3 { font-weight: 600; margin-top: 30px; }
+    #cfp h5 { font-weight: 600; margin-top: 20px; margin-bottom: 10px; }
+    #cfp p { margin-bottom: 16px; }
+    #cfp ul.key-dates { list-style: none; padding-left: 0; }
+    #cfp ul.key-dates li { padding: 4px 0 4px 28px; position: relative; }
+    #cfp ul.key-dates li i { position: absolute; left: 0; top: 6px; color: #f82249; }
+    #footer { padding-top: 25px; }
+    #footer .credits { line-height: 1.8; }
+  </style>
+</head>
+
+<body>
+
+  <header id="header" class="d-flex align-items-center ">
+    <div class="container-fluid container-xxl d-flex align-items-center">
+
+      <nav id="navbar" class="navbar order-last order-lg-0 ms-auto">
+        <ul>
+          <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
+          <li><a class="nav-link scrollto" href="#about">About</a></li>
+          <li><a class="nav-link scrollto" href="#topic">Topics</a></li>
+          <li><a class="nav-link scrollto" href="#cfp">Call for Papers</a></li>
+          <li><a class="nav-link scrollto" href="#speakers">Speakers</a></li>
+          <li><a class="nav-link scrollto" href="#schedule">Schedule</a></li>
+          <li><a class="nav-link scrollto" href="#organizers">Organizers</a></li>
+          <!-- TODO: add the workshop contact address, e.g.
+          <li><a class="nav-link scrollto" href="mailto:YOUR-LIST@googlegroups.com">Contact</a></li> -->
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <section id="hero">
+    <div class="hero-container" data-aos="zoom-in" data-aos-delay="200">
+      <h1 class="mb-4 pb-0" style="text-transform: none;">
+        ICLR 2027 Workshop <br>
+        Coding Agents for Interactive Worlds<br>
+      </h1>
+      <h2 class="mb-4 pb-0" style="text-transform: none; color: white;">
+        April 29 or 30, 2027<br>
+        San Francisco, USA
+      </h2>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="about">
+      <div class="container position-relative" data-aos="fade-up">
+        <div class="row">
+          <div class="col-lg-12">
+            <h2>About The Workshop</h2>
+            <p style="font-size: 18px;">
+              An agent enters an unfamiliar game, writes a program describing how objects move, and uses that program to plan its next action. When the outcome differs from its prediction, the agent revises the program and tries again. A robot could use a similar process to model an object's behavior or refine a manipulation routine, drawing on visual observations and physical feedback. In both cases, <b>coding becomes a means of acquiring knowledge through interaction</b>, with programs representing what the agent has learned about its environment and how to act within it.
+            </p>
+            <p style="font-size: 18px;">
+              Coding agents can use programs to represent what they learn about an environment and guide their actions within it. By constructing <b>executable world models, policies, and reusable skills</b>, agents can turn interaction feedback into explicit revisions of their knowledge. Such adaptation requires identifying which assumptions to revise from evidence that may be incomplete or delayed: unfamiliar dynamics, partial observability, and the differing costs and constraints of virtual and physical interaction all shape what an agent can learn.
+            </p>
+            <p style="font-size: 18px;">
+              This workshop brings together researchers in <b>program synthesis, reinforcement learning, foundation models, and embodied AI</b> to study learning through code across virtual and physical worlds. Through invited talks, contributed papers, and discussion, we aim to identify shared research challenges and develop evaluation practices that distinguish knowledge acquired through interaction from foundation-model priors, available interfaces, and computational resources.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="topic" class="section-with-bg">
+      <br>
+      <br>
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Topics</h2>
+          <p>We organize the discussion around three connected themes:</p>
+        </div>
+        <div id="topics">
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                <b style="font-size: 18px; color: #343a40;">(1) Representing the World:</b>
+                <p style="color: #6c757d; margin-top: 10px;">Programs can express environment dynamics, policies, and reusable skills at different levels of abstraction. Which structures support prediction and action, and how should they represent uncertainty? We invite contributions on program representations and their connections to neural perception and control, including comparisons across virtual and physical environments that clarify the effects of state representations, available action primitives, and the division of computation between code and learned components.</p>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                <b style="font-size: 18px; color: #343a40;">(2) Learning Through Code:</b>
+                <p style="color: #6c757d; margin-top: 10px;">Agents must construct useful programs from prior knowledge and experience, then adapt them as new evidence arrives. How can foundation models use interaction to acquire programs that remain useful as tasks and conditions change? Relevant topics include exploration, program synthesis and repair, diagnosis of execution failures, preservation of earlier skills, the choice between structural edits and updates to learned components, and the effects of reset access and experiment costs on learning.</p>
+              </div>
+            </div>
+          </div>
+          <div class="row mb-4">
+            <div class="col-12">
+              <div class="topic-panel interactive-panel p-4 border shadow-sm rounded" style="background: #ffffff;">
+                <b style="font-size: 18px; color: #343a40;">(3) Testing What Agents Learn:</b>
+                <p style="color: #6c757d; margin-top: 10px;">How should benchmarks measure task performance, learning efficiency, and transfer while remaining informative as capabilities improve? We welcome new benchmarks, evaluation protocols, and analyses of existing tests, including held-out environment families, procedurally varied rules and dynamics, and controlled changes in observability and action interfaces, with explicit accounting for interaction and computation budgets and for the contribution of foundation-model priors and agent scaffolding.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size: 17px;">
+          We welcome methods, theoretical analyses, controlled experiments, and failure studies addressing these aspects of interactive coding agents, in games, software environments, simulation, and robotics.
+        </p>
+      </div>
+      <br>
+    </section>
+
+    <section id="cfp">
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Call For Papers</h2>
+        </div>
+
+        <p>
+          The <b>Workshop on Coding Agents for Interactive Worlds @ ICLR 2027</b> invites submissions on how agents learn through code: representing the world with programs grounded in perception and action, constructing, diagnosing, and revising programs from experience, and testing what agents learn through evaluations of performance, learning efficiency, and transfer. The workshop is intended for new and ongoing work.
+        </p>
+
+        <h3>Key Dates</h3>
+        <ul class="key-dates">
+          <li><i class="bi bi-check-lg"></i><b>Submission Deadline (full and short papers)</b>: February 1, 2027, AoE</li>
+          <li><i class="bi bi-check-lg"></i><b>Accept/Reject Notification</b>: February 23, 2027, AoE</li>
+          <li><i class="bi bi-check-lg"></i><b>Camera-Ready Deadline</b>: March 12, 2027, AoE</li>
+          <li><i class="bi bi-check-lg"></i><b>Workshop Date</b>: April 29 or April 30, 2027</li>
+        </ul>
+        All deadlines follow the <a href="https://time.is/Anywhere_on_Earth" target="_blank" rel="noopener">Anywhere on Earth (AoE)</a> timezone. Workshop sessions use local San Francisco time.
+        <br>
+        <br>
+
+        <h3>Submission Site</h3>
+        <p>
+          Submissions will be managed via OpenReview. All authors must maintain up-to-date OpenReview profiles to ensure proper conflict-of-interest management and paper matching.
+          <a href="https://docs.openreview.net/getting-started/creating-an-openreview-profile" target="_blank" rel="noopener">Learn how to create an OpenReview profile here</a>.
+          <br>
+          <br>
+          <!-- TODO: replace with the OpenReview portal link once it is live -->
+          The OpenReview submission portal link will be posted here.
+        </p>
+
+        <h3>Submission Guidelines</h3>
+        <h5>Paper Formats</h5>
+        <ul>
+          <li><b>Research papers</b>: up to <b>8 pages</b>, excluding references and appendices. Research papers may present methods, theory, or substantial empirical studies.</li>
+          <li><b>Short papers</b>: <b>2 to 4 pages</b>, excluding references and appendices. Short papers may present focused experiments, early results, benchmarks, failure analyses, demonstrations, or positions supported by a concrete research argument. Self-contained preliminary results, modest theoretical contributions, follow-up experiments, re-analyses, and new perspectives on existing work are all welcome.</li>
+        </ul>
+        <p>
+          Formatting follows the ICLR workshop requirements. Both formats are eligible for posters and oral selection, and short papers receive the same review criteria as full papers, with their scope assessed relative to their length.
+        </p>
+
+        <h5>Non-Archival Policy</h5>
+        <p>
+          The workshop is <b>non-archival</b>. We welcome papers under review at other venues, but papers already published in an archival venue, including papers accepted to the ICLR 2027 main track, are not eligible.
+        </p>
+
+        <h5>Review Process</h5>
+        <p>
+          Reviewing is <b>double-blind</b>, with at least two reviews per paper. Evaluation will consider relevance, technical soundness, clarity, and the strength of the evidence or argument. For empirical claims, reviewers will consider whether the evaluation supports the stated scope, including the use of privileged information and computational resources. A negative result or controlled small-scale study can be valuable without improving a leaderboard score. Submissions involving an organizer will be handled by an unconflicted organizer and independent reviewers.
+        </p>
+
+        <h5>AI-Use Policy</h5>
+        <p>
+          Submissions must be primarily human-authored and reflect the authors' original thought and analysis; AI-generated papers are not eligible. AI assistance is permitted, with human authors responsible for correctness, originality, accurate citations, and any disclosure required by the applicable ICLR policy. All acceptance decisions and substantive reviews will be made by human reviewers.
+        </p>
+
+        <h5>Presentation and Reproducibility</h5>
+        <p>
+          All accepted papers will be invited to present posters, and six will be selected for oral presentations based on quality, relevance, and their contribution to the workshop's discussion. Poster presenters may include recorded or laptop-based demonstrations. Authors are encouraged to share code, prompts, program revisions, and evaluation traces when feasible; proprietary models or unavailable hardware will not automatically preclude participation, but their implications for reproducibility should be stated.
+        </p>
+      </div>
+    </section>
+
+    <section id="speakers" class="section-with-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Invited Speakers</h2>
+        </div>
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/graham_neubig.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/graham_neubig.svg';" alt="Graham Neubig" class="img-fluid">
+              <br><a href="https://www.lti.cmu.edu/people/faculty/neubig-graham.html" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Graham Neubig</a>
+              <p>Carnegie Mellon University</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/kevin_ellis.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/kevin_ellis.svg';" alt="Kevin Ellis" class="img-fluid">
+              <br><a href="https://www.cs.cornell.edu/~ellisk/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Kevin Ellis</a>
+              <p>Cornell University</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/weizhu_chen.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/weizhu_chen.svg';" alt="Weizhu Chen" class="img-fluid">
+              <br><a href="https://openreview.net/profile?id=~Weizhu_Chen1" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Weizhu Chen</a>
+              <p>Microsoft AI</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/yewen_evan_pu.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/yewen_evan_pu.svg';" alt="Yewen (Evan) Pu" class="img-fluid">
+              <br><a href="https://evanthebouncy.github.io/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Yewen (Evan) Pu</a>
+              <p>Nanyang Technological University</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/zora_zhiruo_wang.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/zora_zhiruo_wang.svg';" alt="Zora Zhiruo Wang" class="img-fluid">
+              <br><a href="https://zorazrw.github.io/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Zora Zhiruo Wang</a>
+              <p>Carnegie Mellon University</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/jiajun_wu.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/jiajun_wu.svg';" alt="Jiajun Wu" class="img-fluid">
+              <br><a href="https://jiajunwu.com/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Jiajun Wu</a>
+              <p>Stanford University</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/angjoo_kanazawa.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/angjoo_kanazawa.svg';" alt="Angjoo Kanazawa" class="img-fluid">
+              <br><a href="https://people.eecs.berkeley.edu/~kanazawa/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Angjoo Kanazawa</a>
+              <p>UC Berkeley</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/chuang_gan.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/chuang_gan.svg';" alt="Chuang Gan" class="img-fluid">
+              <br><a href="https://people.csail.mit.edu/ganchuang/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Chuang Gan</a>
+              <p>UMass Amherst</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100">
+              <img src="assets/img/speakers/david_lindell.jpg" onerror="this.onerror=null;this.src='assets/img/speakers/david_lindell.svg';" alt="David Lindell" class="img-fluid">
+              <br><a href="https://davidlindell.com/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">David Lindell</a>
+              <p>University of Toronto</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="schedule" style="padding-top: 20px;">
+      <br>
+      <br>
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Schedule</h2>
+          <p>Tentative workshop schedule. Talk titles will be announced with the preliminary program.</p>
+        </div>
+        <div class="table-responsive">
+          <table class="schedule-table table align-middle">
+            <thead>
+              <tr>
+                <th>Time (PDT)</th>
+                <th>Session</th>
+                <th>Speaker</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <td class="time">9:00 – 9:10</td>
+              <td>Opening Remarks</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="time">9:10 – 9:35</td>
+              <td>Invited Talk 1</td>
+              <td>Graham Neubig</td>
+            </tr>
+            <tr>
+              <td class="time">9:35 – 10:00</td>
+              <td>Invited Talk 2</td>
+              <td>Kevin Ellis</td>
+            </tr>
+            <tr class="poster-row">
+              <td class="time">10:00 – 11:00</td>
+              <td>Poster Session I &amp; Coffee Break</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="time">11:00 – 11:25</td>
+              <td>Invited Talk 3</td>
+              <td>Weizhu Chen</td>
+            </tr>
+            <tr>
+              <td class="time">11:25 – 11:50</td>
+              <td>Invited Talk 4</td>
+              <td>Yewen (Evan) Pu</td>
+            </tr>
+            <tr>
+              <td class="time">11:50 – 12:15</td>
+              <td>Invited Talk 5</td>
+              <td>Zora Zhiruo Wang</td>
+            </tr>
+            <tr>
+              <td class="time">12:15 – 13:00</td>
+              <td>Contributed Oral Session I (three papers)</td>
+              <td></td>
+            </tr>
+            <tr class="break-row">
+              <td class="time">13:00 – 13:55</td>
+              <td>Lunch Break</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="time">13:55 – 14:20</td>
+              <td>Invited Talk 6</td>
+              <td>Jiajun Wu</td>
+            </tr>
+            <tr>
+              <td class="time">14:20 – 14:45</td>
+              <td>Invited Talk 7</td>
+              <td>Angjoo Kanazawa</td>
+            </tr>
+            <tr>
+              <td class="time">14:45 – 15:10</td>
+              <td>Invited Talk 8</td>
+              <td>Chuang Gan</td>
+            </tr>
+            <tr>
+              <td class="time">15:10 – 15:35</td>
+              <td>Invited Talk 9</td>
+              <td>David Lindell</td>
+            </tr>
+            <tr class="poster-row">
+              <td class="time">15:35 – 16:35</td>
+              <td>Poster Session II &amp; Coffee Break</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="time">16:35 – 17:20</td>
+              <td>Contributed Oral Session II (three papers)</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="time">17:20 – 18:00</td>
+              <td>Moderated Discussion &amp; Closing Remarks</td>
+              <td></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top: 20px;">
+          The closing discussion will ask: <i>What experiment would convince us that an agent learned reusable knowledge through code?</i>
+        </p>
+      </div>
+    </section>
+
+    <section id="organizers" class="section-with-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-header">
+          <h2>Organizers</h2>
+          <p>This workshop is organized by</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/andrea_zanette.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/andrea_zanette.svg';" alt="Andrea Zanette" class="img-fluid">
+              <br><a href="https://azanette.com/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Andrea Zanette</a>
+              <p>Carnegie Mellon University</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/haiwen_haven_feng.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/haiwen_haven_feng.svg';" alt="Haiwen (Haven) Feng" class="img-fluid">
+              <br><a href="https://havenfeng.github.io/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Haiwen (Haven) Feng</a>
+              <p>UC Berkeley / Impossible Research</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/xiuyu_li.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/xiuyu_li.svg';" alt="Xiuyu Li" class="img-fluid">
+              <br><a href="https://xiuyuli.com/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Xiuyu Li</a>
+              <p>Impossible Research</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/guanning_zeng.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/guanning_zeng.svg';" alt="Guanning Zeng" class="img-fluid">
+              <br><a href="https://scholar.google.com/citations?user=SU6ooAQAAAAJ&amp;hl=en" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Guanning Zeng</a>
+              <p>Carnegie Mellon University</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/yuda_song.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/yuda_song.svg';" alt="Yuda Song" class="img-fluid">
+              <br><a href="https://yudasong.github.io/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Yuda Song</a>
+              <p>Carnegie Mellon University</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/guanya_shi.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/guanya_shi.svg';" alt="Guanya Shi" class="img-fluid">
+              <br><a href="https://www.gshi.me/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Guanya Shi</a>
+              <p>Carnegie Mellon University</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/jiayuan_mao.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/jiayuan_mao.svg';" alt="Jiayuan Mao" class="img-fluid">
+              <br><a href="https://jiayuanm.com/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Jiayuan Mao</a>
+              <p>University of Pennsylvania</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+            <div class="speaker" data-aos="fade-up" data-aos-delay="100" style="text-align: center;">
+              <img src="assets/img/organizers/hanqi_zhou.jpg" onerror="this.onerror=null;this.src='assets/img/organizers/hanqi_zhou.svg';" alt="Hanqi Zhou" class="img-fluid">
+              <br><a href="https://zhouhq10.github.io/" target="_blank" rel="noopener" style="font-size: 1.2em; color: #00356B;">Hanqi Zhou</a>
+              <p>UC Berkeley / University of Washington</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="copyright">
+      </div>
+      <div class="credits">
+        Template adopted from <a href="https://lifelongagent.github.io/iclr26.html">Lifelong Agents @ ICLR 2026</a>, based on TheEvent by <a href="https://bootstrapmade.com/">BootstrapMade</a>.<br>
+        Hero photo: <a href="https://commons.wikimedia.org/wiki/File:GoldenGateBridge-001.jpg">Golden Gate Bridge</a> by Rich Niewiroski Jr., <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>.
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
